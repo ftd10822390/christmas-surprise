@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;600;700;800&display=swap');
+:root { --gold:#ffd98a; --cream:#fff8e9; --red:#c72c45; }
+* { box-sizing:border-box; }
+body {
+  margin:0; min-height:100vh; color:var(--cream); font-family:'Nunito',sans-serif;
+  background: radial-gradient(ellipse at 50% 18%, #203c68 0%, #102748 38%, #07152e 76%, #030a19 100%);
+  overflow-x:hidden;
+}
+.sky-glow { position:fixed; inset:0; pointer-events:none; background:radial-gradient(circle at 50% 30%, #8db8e51c, transparent 48%); }
+#snow { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:5; }
+.flake { position:absolute; top:-15px; color:#fff; opacity:.85; animation:fall linear infinite; text-shadow:0 0 8px #fff; }
+@keyframes fall { to { transform:translate3d(35px,110vh,0) rotate(360deg); } }
+.page { width:min(920px,92%); margin:auto; padding:38px 0 24px; text-align:center; position:relative; z-index:1; }
+.eyebrow { color:var(--gold); letter-spacing:3px; font-size:.72rem; font-weight:800; }
+h1 { margin:8px 0 8px; font-family:'Great Vibes',cursive; font-size:clamp(3.5rem,10vw,6.4rem); line-height:1.1; color:#fff2d3; text-shadow:0 4px 22px #f6c66b66; }
+.intro { color:#d9e7f8; font-size:1.02rem; margin:0 auto 20px; max-width:560px; }
+.scene { min-height:360px; position:relative; display:flex; align-items:center; justify-content:center; isolation:isolate; }
+.scene:before { content:""; position:absolute; bottom:15px; left:0; right:0; height:90px; background:linear-gradient(180deg,#dcecff,#fff); border-radius:50% 50% 0 0 / 30% 30% 0 0; opacity:.95; z-index:-1; }
+.moon { position:absolute; width:95px; height:95px; border-radius:50%; background:#fff0c6; box-shadow:0 0 40px #ffe4a888; right:9%; top:14px; }
+.tree { position:absolute; font-size:clamp(3rem,8vw,5.5rem); filter:drop-shadow(0 8px 8px #0005); }
+.tree-one { left:3%; bottom:48px; } .tree-two { right:2%; bottom:48px; }
+.santa-card { width:min(560px,78%); position:relative; border:4px solid #fff2d0; border-radius:22px; overflow:hidden; box-shadow:0 18px 55px #0008,0 0 30px #f6d48c33; background:#172b49; transform:rotate(-1deg); }
+.santa-card img { display:block; width:100%; height:auto; }
+.image-caption { position:absolute; left:0; right:0; bottom:0; padding:13px 10px; color:white; font-weight:800; font-size:1rem; background:linear-gradient(transparent,#07152ee8); text-shadow:0 2px 5px #000; }
+.gift-row { position:absolute; bottom:0; left:50%; transform:translateX(-50%); display:flex; gap:16px; font-size:2.5rem; filter:drop-shadow(0 5px 4px #0005); }
+.for-you { margin:22px 0 4px; color:var(--gold); font-size:clamp(1.25rem,4vw,1.8rem); }
+.hint { color:#d4e0ef; margin:6px 0 16px; }
+.gift-button { border:0; border-radius:999px; padding:13px 25px; background:linear-gradient(135deg,#e74b5e,#a91636); color:white; font:800 1rem 'Nunito',sans-serif; cursor:pointer; box-shadow:0 8px 25px #e33b5555; transition:transform .2s, box-shadow .2s; }
+.gift-button:hover { transform:translateY(-3px) scale(1.03); box-shadow:0 12px 30px #e33b5577; }
+.button-gift { margin-right:8px; font-size:1.25rem; }
+.message { margin:28px auto 8px; max-width:650px; padding:26px clamp(18px,5vw,38px); border:1px solid #ffe1a877; border-radius:22px; background:linear-gradient(145deg,#142d4beF,#0a1b35f2); box-shadow:0 12px 40px #0005; animation:pop .55s ease both; }
+.message h2 { color:var(--gold); font-family:'Great Vibes',cursive; font-size:3rem; margin:0 0 8px; }
+.message p { line-height:1.75; color:#f2f5fa; }
+.sparkle { font-size:1.4rem; }
+.signoff { margin-top:20px; }
+.hidden { display:none; }
+@keyframes pop { from { opacity:0; transform:translateY(20px) scale(.97); } to { opacity:1; transform:translateY(0) scale(1); } }
+footer { margin-top:36px; color:#a9bdd7; font-size:.8rem; }
+@media(max-width:520px) { .page{padding-top:28px}.scene{min-height:280px}.moon{width:65px;height:65px;right:5%}.tree-one{left:-3%}.tree-two{right:-4%}.santa-card{width:84%;border-width:3px}.gift-row{font-size:2rem} }
